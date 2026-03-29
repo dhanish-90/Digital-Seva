@@ -1,0 +1,24 @@
+packages:
+  "framer-motion": "For page transitions, scroll reveals, and micro-interactions"
+  "embla-carousel-react": "For the hero image slider, testimonials, and partner logos"
+  "embla-carousel-autoplay": "For auto-advancing the carousels"
+  "@hookform/resolvers": "For form validation with zod"
+  "react-hook-form": "For handling login/register forms"
+
+images:
+  - path: "artifacts/digital-seva-kendra/public/images/logo.png"
+    description: "Professional modern abstract logo mark for an Indian digital government services portal, deep blue and orange colors, clean white background, minimalist"
+    aspect_ratio: "1:1"
+  - path: "artifacts/digital-seva-kendra/public/images/about-illustration.png"
+    description: "Clean vector illustration of a digital payment transaction and document verification, professional blue and orange corporate theme"
+    aspect_ratio: "4:3"
+  - path: "artifacts/digital-seva-kendra/public/images/digital-center.png"
+    description: "Modern vector illustration of a digital service center in India, people using computers, bright positive atmosphere, corporate blue styling"
+    aspect_ratio: "16:9"
+  - path: "artifacts/digital-seva-kendra/public/images/app-mockup.png"
+    description: "Clean 3D render of a modern smartphone showing a financial services app dashboard, floating icons, blue and orange color scheme on transparent background"
+    aspect_ratio: "3:4"
+
+notes:
+  - This is a frontend-only static clone with functional UI components but no real backend.
+  - Authentication forms (Login/Register) will simulate actions using local state/toasts.
